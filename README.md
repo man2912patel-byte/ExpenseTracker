@@ -2,7 +2,7 @@
 
 A simple command-line Expense Tracker built using Python as part of the **DecodeLabs Python Programming Internship (Week 1 - Project 2)**.
 
-## ✨ Features
+##✨ Features
 - ➕ Add Expenses
 - 📊 Calculate Total Expenses
 - 🔁 Continuous Input
